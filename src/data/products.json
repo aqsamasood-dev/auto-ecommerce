@@ -1,0 +1,562 @@
+[
+  {
+    "id": "1",
+    "name": "Premium Brake Pads Set",
+    "description": "High-performance ceramic brake pads designed for superior stopping power and reduced noise. Compatible with most sedan and SUV models.",
+    "price": 89.99,
+    "category": "Brakes",
+    "brand": "AutoPro",
+    "images": [
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 25,
+    "specifications": {
+      "Material": "Ceramic",
+      "Warranty": "2 Years",
+      "Noise Level": "Ultra Quiet",
+      "Temperature Range": "-40°F to 1200°F"
+    },
+    "compatibility": ["Honda Accord", "Toyota Camry", "Nissan Altima", "Ford Fusion"],
+    "partNumber": "AP-BP-001",
+    "weight": 2.5,
+    "dimensions": {
+      "length": 6.5,
+      "width": 4.2,
+      "height": 1.8
+    }
+  },
+  {
+    "id": "2",
+    "name": "High-Flow Air Filter",
+    "description": "Performance air filter that increases airflow to your engine, improving horsepower and fuel efficiency while providing excellent filtration.",
+    "price": 45.99,
+    "category": "Engine",
+    "brand": "FlowMax",
+    "images": [
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 40,
+    "specifications": {
+      "Material": "Cotton Gauze",
+      "Filtration": "99.2%",
+      "Cleaning": "Washable",
+      "Airflow": "+15% vs OEM"
+    },
+    "compatibility": ["Ford Mustang", "Chevrolet Camaro", "Dodge Challenger", "BMW 3 Series"],
+    "partNumber": "FM-AF-002",
+    "weight": 1.2,
+    "dimensions": {
+      "length": 12.0,
+      "width": 8.5,
+      "height": 2.0
+    }
+  },
+  {
+    "id": "3",
+    "name": "LED Headlight Conversion Kit",
+    "description": "Ultra-bright LED headlight bulbs with 6000K color temperature. Easy plug-and-play installation with built-in cooling system.",
+    "price": 129.99,
+    "category": "Lighting",
+    "brand": "BrightBeam",
+    "images": [
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 18,
+    "specifications": {
+      "Brightness": "12,000 Lumens",
+      "Color Temperature": "6000K",
+      "Lifespan": "50,000 Hours",
+      "Power": "60W"
+    },
+    "compatibility": ["Honda Civic", "Toyota Corolla", "Mazda 3", "Hyundai Elantra"],
+    "partNumber": "BB-LED-003",
+    "weight": 0.8,
+    "dimensions": {
+      "length": 4.5,
+      "width": 2.8,
+      "height": 1.5
+    }
+  },
+  {
+    "id": "4",
+    "name": "Performance Cold Air Intake",
+    "description": "Complete cold air intake system designed to maximize airflow and engine performance. Includes all necessary hardware and installation instructions.",
+    "price": 299.99,
+    "category": "Engine",
+    "brand": "PowerFlow",
+    "images": [
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 12,
+    "specifications": {
+      "Material": "Aluminum",
+      "Filter Type": "Oiled Cotton",
+      "Power Gain": "+15-20 HP",
+      "Installation": "2-3 Hours"
+    },
+    "compatibility": ["Subaru WRX", "Ford Focus ST", "Volkswagen GTI", "Honda Civic Si"],
+    "partNumber": "PF-CAI-004",
+    "weight": 8.5,
+    "dimensions": {
+      "length": 24.0,
+      "width": 12.0,
+      "height": 8.0
+    }
+  },
+  {
+    "id": "5",
+    "name": "Premium Motor Oil 5W-30",
+    "description": "Full synthetic motor oil providing superior engine protection and performance. Meets API SN and ILSAC GF-5 specifications.",
+    "price": 32.99,
+    "category": "Fluids",
+    "brand": "SynthMax",
+    "images": [
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 75,
+    "specifications": {
+      "Viscosity": "5W-30",
+      "Type": "Full Synthetic",
+      "Volume": "5 Quarts",
+      "API Rating": "SN"
+    },
+    "compatibility": ["Most gasoline engines", "Turbocharged engines", "High-mileage vehicles"],
+    "partNumber": "SM-OIL-005",
+    "weight": 10.5,
+    "dimensions": {
+      "length": 12.0,
+      "width": 8.0,
+      "height": 10.0
+    }
+  },
+  {
+    "id": "6",
+    "name": "Heavy-Duty Shock Absorbers",
+    "description": "Gas-charged shock absorbers designed for trucks and SUVs. Provides improved ride comfort and vehicle control on all terrains.",
+    "price": 149.99,
+    "category": "Suspension",
+    "brand": "RideControl",
+    "images": [
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 22,
+    "specifications": {
+      "Type": "Gas-Charged",
+      "Load Capacity": "2000 lbs",
+      "Warranty": "Lifetime",
+      "Installation": "Professional Recommended"
+    },
+    "compatibility": ["Ford F-150", "Chevrolet Silverado", "Ram 1500", "Toyota Tundra"],
+    "partNumber": "RC-SHOCK-006",
+    "weight": 3.2,
+    "dimensions": {
+      "length": 18.0,
+      "width": 4.0,
+      "height": 4.0
+    }
+  },
+  {
+    "id": "7",
+    "name": "Universal Floor Mats Set",
+    "description": "All-weather floor mats made from durable rubber material. Custom-fit design with anti-slip backing for maximum protection.",
+    "price": 79.99,
+    "category": "Interior",
+    "brand": "FloorGuard",
+    "images": [
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 35,
+    "specifications": {
+      "Material": "Heavy-Duty Rubber",
+      "Set": "Front & Rear",
+      "Color": "Black",
+      "Cleaning": "Easy Wash"
+    },
+    "compatibility": ["Most sedan and compact cars", "Universal fit"],
+    "partNumber": "FG-MAT-007",
+    "weight": 4.5,
+    "dimensions": {
+      "length": 28.0,
+      "width": 18.0,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "8",
+    "name": "Performance Spark Plugs Set",
+    "description": "Iridium spark plugs designed for maximum performance and longevity. Improves fuel efficiency and engine smoothness.",
+    "price": 69.99,
+    "category": "Engine",
+    "brand": "IgnitePro",
+    "images": [
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 45,
+    "specifications": {
+      "Material": "Iridium",
+      "Gap": "0.032\"",
+      "Set Size": "4 Plugs",
+      "Lifespan": "100,000 Miles"
+    },
+    "compatibility": ["4-cylinder engines", "Honda", "Toyota", "Nissan", "Mazda"],
+    "partNumber": "IP-PLUG-008",
+    "weight": 0.5,
+    "dimensions": {
+      "length": 3.5,
+      "width": 0.8,
+      "height": 0.8
+    }
+  },
+  {
+    "id": "9",
+    "name": "Ceramic Coating Kit",
+    "description": "Professional-grade ceramic coating kit for paint protection. Provides long-lasting shine and protection against UV rays and contaminants.",
+    "price": 189.99,
+    "category": "Exterior",
+    "brand": "ShieldMax",
+    "images": [
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 15,
+    "specifications": {
+      "Coverage": "Complete Vehicle",
+      "Durability": "5 Years",
+      "Application": "DIY Friendly",
+      "Kit Contents": "Coating, Applicators, Towels"
+    },
+    "compatibility": ["All vehicle types", "All paint colors"],
+    "partNumber": "SM-COAT-009",
+    "weight": 2.0,
+    "dimensions": {
+      "length": 10.0,
+      "width": 8.0,
+      "height": 4.0
+    }
+  },
+  {
+    "id": "10",
+    "name": "Heavy-Duty Battery",
+    "description": "Maintenance-free AGM battery with superior starting power and deep-cycle capability. Perfect for trucks and performance vehicles.",
+    "price": 259.99,
+    "category": "Electrical",
+    "brand": "PowerCell",
+    "images": [
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 8,
+    "specifications": {
+      "Type": "AGM",
+      "Capacity": "800 CCA",
+      "Reserve": "140 Minutes",
+      "Warranty": "4 Years"
+    },
+    "compatibility": ["Group 65 Battery", "Most trucks and SUVs"],
+    "partNumber": "PC-BATT-010",
+    "weight": 45.0,
+    "dimensions": {
+      "length": 12.0,
+      "width": 6.9,
+      "height": 7.5
+    }
+  },
+  {
+    "id": "11",
+    "name": "Sport Exhaust System",
+    "description": "Performance cat-back exhaust system with aggressive sound and improved flow. Mandrel-bent stainless steel construction.",
+    "price": 799.99,
+    "category": "Exhaust",
+    "brand": "ThunderTube",
+    "images": [
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": false,
+    "stockQuantity": 0,
+    "specifications": {
+      "Material": "304 Stainless Steel",
+      "Diameter": "3 Inch",
+      "Sound Level": "Aggressive",
+      "Installation": "Bolt-On"
+    },
+    "compatibility": ["Mustang GT", "Camaro SS", "Challenger R/T"],
+    "partNumber": "TT-EXH-011",
+    "weight": 35.0,
+    "dimensions": {
+      "length": 48.0,
+      "width": 12.0,
+      "height": 8.0
+    }
+  },
+  {
+    "id": "12",
+    "name": "Racing Coilover Kit",
+    "description": "Adjustable coilover suspension system for track and street use. 32-way damping adjustment with height adjustability.",
+    "price": 1299.99,
+    "category": "Suspension",
+    "brand": "TrackMaster",
+    "images": [
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 5,
+    "specifications": {
+      "Adjustability": "32-Way Damping",
+      "Height Range": "2-4 Inches",
+      "Spring Rate": "Variable",
+      "Pillow Balls": "Included"
+    },
+    "compatibility": ["Honda Civic Type R", "Subaru WRX STI", "Mitsubishi Evo"],
+    "partNumber": "TM-COIL-012",
+    "weight": 55.0,
+    "dimensions": {
+      "length": 24.0,
+      "width": 18.0,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "13",
+    "name": "Carbon Fiber Hood",
+    "description": "Lightweight carbon fiber hood that reduces weight while adding aggressive styling. Pre-drilled for easy installation.",
+    "price": 1899.99,
+    "category": "Body",
+    "brand": "CarbonPro",
+    "images": [
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 3,
+    "specifications": {
+      "Material": "Carbon Fiber",
+      "Weight": "15 lbs",
+      "Finish": "Clear Coat",
+      "Installation": "Direct Replacement"
+    },
+    "compatibility": ["BMW M3", "Mercedes AMG C63", "Audi RS4"],
+    "partNumber": "CP-HOOD-013",
+    "weight": 15.0,
+    "dimensions": {
+      "length": 54.0,
+      "width": 36.0,
+      "height": 4.0
+    }
+  },
+  {
+    "id": "14",
+    "name": "Turbo Upgrade Kit",
+    "description": "Complete turbocharger upgrade kit with all necessary components. Significantly increases horsepower and torque output.",
+    "price": 3499.99,
+    "category": "Engine",
+    "brand": "BoostMax",
+    "images": [
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": false,
+    "stockQuantity": 0,
+    "specifications": {
+      "Power Gain": "+150-200 HP",
+      "Boost Pressure": "15-20 PSI",
+      "Cooling": "Air-to-Air",
+      "Installation": "Professional Required"
+    },
+    "compatibility": ["Subaru WRX", "Ford EcoBoost", "BMW N54/N55"],
+    "partNumber": "BM-TURBO-014",
+    "weight": 25.0,
+    "dimensions": {
+      "length": 18.0,
+      "width": 12.0,
+      "height": 10.0
+    }
+  },
+  {
+    "id": "15",
+    "name": "Racing Seats Set",
+    "description": "FIA-approved racing seats with 5-point harness compatibility. Lightweight construction with maximum support and safety.",
+    "price": 2199.99,
+    "category": "Interior",
+    "brand": "SeatPro",
+    "images": [
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 4,
+    "specifications": {
+      "Approval": "FIA 8855-1999",
+      "Material": "Carbon Fiber Shell",
+      "Padding": "Fire-Resistant Foam",
+      "Weight": "22 lbs each"
+    },
+    "compatibility": ["Universal with mounting brackets", "Track vehicles"],
+    "partNumber": "SP-SEAT-015",
+    "weight": 44.0,
+    "dimensions": {
+      "length": 28.0,
+      "width": 20.0,
+      "height": 32.0
+    }
+  },
+  {
+    "id": "16",
+    "name": "Wheel Spacer Set",
+    "description": "Hub-centric wheel spacers for improved stance and wheel fitment. Made from aerospace-grade aluminum with extended studs.",
+    "price": 199.99,
+    "category": "Wheels",
+    "brand": "SpaceMaster",
+    "images": [
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 20,
+    "specifications": {
+      "Thickness": "20mm",
+      "Material": "6061-T6 Aluminum",
+      "Hub Centric": "Yes",
+      "Extended Studs": "Included"
+    },
+    "compatibility": ["BMW", "Mercedes", "Audi", "Volkswagen"],
+    "partNumber": "SM-SPACE-016",
+    "weight": 3.5,
+    "dimensions": {
+      "length": 8.0,
+      "width": 8.0,
+      "height": 1.0
+    }
+  },
+  {
+    "id": "17",
+    "name": "Performance Chip Tuner",
+    "description": "OBD2 performance chip that optimizes engine parameters for increased power and fuel efficiency. Easy plug-and-play installation.",
+    "price": 149.99,
+    "category": "Engine",
+    "brand": "ChipMax",
+    "images": [
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 30,
+    "specifications": {
+      "Connection": "OBD2 Port",
+      "Power Gain": "+35 HP / +70 Torque",
+      "Fuel Economy": "+4 MPG",
+      "Installation": "Plug & Play"
+    },
+    "compatibility": ["Most 2005+ vehicles", "Gasoline engines only"],
+    "partNumber": "CM-CHIP-017",
+    "weight": 0.2,
+    "dimensions": {
+      "length": 3.0,
+      "width": 2.0,
+      "height": 1.0
+    }
+  },
+  {
+    "id": "18",
+    "name": "Roll Cage Kit",
+    "description": "Multi-point roll cage designed for maximum safety in racing applications. Meets NHRA and SCCA specifications.",
+    "price": 1599.99,
+    "category": "Safety",
+    "brand": "SafetyFirst",
+    "images": [
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 2,
+    "specifications": {
+      "Points": "10-Point",
+      "Material": "DOM Steel Tubing",
+      "Certification": "NHRA/SCCA",
+      "Installation": "Welding Required"
+    },
+    "compatibility": ["Mustang", "Camaro", "Challenger", "Corvette"],
+    "partNumber": "SF-CAGE-018",
+    "weight": 85.0,
+    "dimensions": {
+      "length": 72.0,
+      "width": 48.0,
+      "height": 36.0
+    }
+  },
+  {
+    "id": "19",
+    "name": "HID Conversion Kit",
+    "description": "High-intensity discharge headlight conversion kit with ballasts and bulbs. 3x brighter than halogen bulbs.",
+    "price": 179.99,
+    "category": "Lighting",
+    "brand": "HIDMax",
+    "images": [
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 25,
+    "specifications": {
+      "Brightness": "8000 Lumens",
+      "Color Temp": "4300K",
+      "Ballast": "Digital Slim",
+      "Lifespan": "3000 Hours"
+    },
+    "compatibility": ["H1", "H3", "H4", "H7", "H11", "9005", "9006"],
+    "partNumber": "HM-HID-019",
+    "weight": 1.5,
+    "dimensions": {
+      "length": 8.0,
+      "width": 6.0,
+      "height": 3.0
+    }
+  },
+  {
+    "id": "20",
+    "name": "Differential Upgrade Kit",
+    "description": "Limited slip differential upgrade for improved traction and handling. Includes all necessary components and fluids.",
+    "price": 899.99,
+    "category": "Drivetrain",
+    "brand": "TractionMax",
+    "images": [
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"
+    ],
+    "inStock": true,
+    "stockQuantity": 6,
+    "specifications": {
+      "Type": "Helical LSD",
+      "Preload": "Adjustable",
+      "Material": "Forged Steel",
+      "Installation": "Professional Recommended"
+    },
+    "compatibility": ["BMW E36", "E46", "E90", "E92", "F30"],
+    "partNumber": "TM-DIFF-020",
+    "weight": 25.0,
+    "dimensions": {
+      "length": 12.0,
+      "width": 12.0,
+      "height": 8.0
+    }
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "id": "ORD-001",
+    "userId": "user-1",
+    "items": [
+      {
+        "product": {
+          "id": "1",
+          "name": "Premium Brake Pads Set",
+          "price": 89.99,
+          "images": ["https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 2
+      },
+      {
+        "product": {
+          "id": "2",
+          "name": "High-Flow Air Filter",
+          "price": 45.99,
+          "images": ["https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 1
+      }
+    ],
+    "total": 225.97,
+    "status": "delivered",
+    "orderDate": "2024-12-15T10:30:00Z",
+    "shippingAddress": {
+      "street": "123 Main St",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zipCode": "90210",
+      "country": "USA"
+    },
+    "trackingNumber": "TRK123456789"
+  },
+  {
+    "id": "ORD-002",
+    "userId": "user-1",
+    "items": [
+      {
+        "product": {
+          "id": "3",
+          "name": "LED Headlight Conversion Kit",
+          "price": 129.99,
+          "images": ["https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 1
+      }
+    ],
+    "total": 129.99,
+    "status": "shipped",
+    "orderDate": "2024-12-20T14:15:00Z",
+    "shippingAddress": {
+      "street": "123 Main St",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zipCode": "90210",
+      "country": "USA"
+    },
+    "trackingNumber": "TRK987654321"
+  },
+  {
+    "id": "ORD-003",
+    "userId": "user-1",
+    "items": [
+      {
+        "product": {
+          "id": "4",
+          "name": "Performance Cold Air Intake",
+          "price": 299.99,
+          "images": ["https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 1
+      },
+      {
+        "product": {
+          "id": "8",
+          "name": "Performance Spark Plugs Set",
+          "price": 69.99,
+          "images": ["https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 1
+      }
+    ],
+    "total": 369.98,
+    "status": "processing",
+    "orderDate": "2024-12-22T09:45:00Z",
+    "shippingAddress": {
+      "street": "123 Main St",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zipCode": "90210",
+      "country": "USA"
+    }
+  },
+  {
+    "id": "ORD-004",
+    "userId": "user-2",
+    "items": [
+      {
+        "product": {
+          "id": "6",
+          "name": "Heavy-Duty Shock Absorbers",
+          "price": 149.99,
+          "images": ["https://images.pexels.com/photos/3807506/pexels-photo-3807506.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 4
+      }
+    ],
+    "total": 599.96,
+    "status": "delivered",
+    "orderDate": "2024-12-10T16:20:00Z",
+    "shippingAddress": {
+      "street": "456 Oak Ave",
+      "city": "Denver",
+      "state": "CO",
+      "zipCode": "80203",
+      "country": "USA"
+    },
+    "trackingNumber": "TRK456789123"
+  },
+  {
+    "id": "ORD-005",
+    "userId": "user-1",
+    "items": [
+      {
+        "product": {
+          "id": "5",
+          "name": "Premium Motor Oil 5W-30",
+          "price": 32.99,
+          "images": ["https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 3
+      },
+      {
+        "product": {
+          "id": "7",
+          "name": "Universal Floor Mats Set",
+          "price": 79.99,
+          "images": ["https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=400"]
+        },
+        "quantity": 1
+      }
+    ],
+    "total": 178.96,
+    "status": "pending",
+    "orderDate": "2024-12-25T11:30:00Z",
+    "shippingAddress": {
+      "street": "123 Main St",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zipCode": "90210",
+      "country": "USA"
+    }
+  }
+]
